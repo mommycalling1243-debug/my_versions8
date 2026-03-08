@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  VITE_SUPABASE_URL = "https://lrdzrsdatnflwuyasili.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "sb_publishable_lDO5br_L-hZioaD90B68Dw_BMfyTmr6"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
